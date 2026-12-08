@@ -56,4 +56,4 @@ Outside of tech, I am a tea lover, Interested in Football and enjoy dancing.
 ## 📫 Let's Connect!
 
 - [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/kirtanp04)
-- 📧 **Email:** [kirtanp.work@gmail.com](mailto:kirtanp.work@gmail.com)
+- 📧 **Email:** [kirtanppatel.work@gmail.com](mailto:kirtanppatel.work@gmail.com)
